@@ -1,0 +1,15 @@
+@import "tailwindcss";
+* {
+  box-sizing: border-box;
+}
+img {
+  margin: auto;
+}
+
+.right {
+  @apply border-green-500 
+}
+
+.wrong {
+  @apply border-red-500
+}
